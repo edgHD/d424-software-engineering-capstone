@@ -1,1 +1,0 @@
-export { default } from "file:///home/edolz1/Desktop/d424-software-engineering-capstone/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"

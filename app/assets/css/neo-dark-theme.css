@@ -1,0 +1,400 @@
+/* NeoLibreRead - Simplified Dark Theme */
+
+:root {
+  /* Dark Color Palette */
+  --neo-black: #0a0a0a;
+  --neo-dark: #1a1a1a;
+  --neo-darker: #222222;
+  --neo-grey: #333333;
+  --neo-light-grey: #555555;
+  
+  /* Accent Colors - More Subtle */
+  --neo-cyan: #4dabf7;
+  --neo-cyan-dark: #339af0;
+  
+  --neo-purple: #9775fa;
+  --neo-purple-dark: #845ef7;
+  
+  --neo-green: #51cf66;
+  --neo-green-dark: #40c057;
+  
+  --neo-orange: #ff922b;
+  --neo-orange-dark: #fd7e14;
+  
+  --neo-pink: #f783ac;
+  --neo-pink-dark: #e64980;
+  
+  /* Text Colors */
+  --neo-text-primary: #ffffff;
+  --neo-text-secondary: #d0d0d0;
+  --neo-text-muted: #999999;
+  --neo-text-inverse: #000000;
+}
+
+/* Global Dark Background */
+body {
+  background: var(--neo-dark);
+  color: var(--neo-text-primary);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Override Bootstrap defaults */
+.bg-primary {
+  background: var(--neo-cyan) !important;
+}
+
+.btn-primary {
+  background: var(--neo-cyan);
+  border: 1px solid var(--neo-cyan);
+  color: var(--neo-text-inverse);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--neo-cyan-dark);
+  border-color: var(--neo-cyan-dark);
+  color: var(--neo-text-inverse);
+}
+
+.btn-success {
+  background: var(--neo-green);
+  border: 1px solid var(--neo-green);
+  color: var(--neo-text-inverse);
+  font-weight: 600;
+}
+
+.btn-success:hover {
+  background: var(--neo-green-dark);
+  border-color: var(--neo-green-dark);
+  color: var(--neo-text-inverse);
+}
+
+.btn-danger {
+  background: var(--neo-pink);
+  border: 1px solid var(--neo-pink);
+  color: var(--neo-text-primary);
+  font-weight: 600;
+}
+
+.btn-danger:hover {
+  background: var(--neo-pink-dark);
+  border-color: var(--neo-pink-dark);
+  color: var(--neo-text-primary);
+}
+
+.btn-warning {
+  background: var(--neo-orange);
+  border: 1px solid var(--neo-orange);
+  color: var(--neo-text-primary);
+  font-weight: 600;
+}
+
+.btn-warning:hover {
+  background: var(--neo-orange-dark);
+  border-color: var(--neo-orange-dark);
+  color: var(--neo-text-primary);
+}
+
+.btn-light {
+  background: var(--neo-grey);
+  border: 1px solid var(--neo-light-grey);
+  color: var(--neo-text-primary);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-light:hover {
+  background: var(--neo-light-grey);
+  color: var(--neo-text-primary);
+  border-color: var(--neo-light-grey);
+}
+
+.btn-outline-primary {
+  border: 1px solid var(--neo-cyan);
+  color: var(--neo-cyan);
+  background: transparent;
+  font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+  background: var(--neo-cyan);
+  color: var(--neo-text-inverse);
+}
+
+/* Cards and Containers */
+.card {
+  background: var(--neo-darker);
+  border: 1px solid var(--neo-light-grey);
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--neo-cyan);
+}
+
+.card-header {
+  background: var(--neo-grey);
+  border-bottom: 1px solid var(--neo-light-grey);
+  color: var(--neo-text-primary);
+  font-weight: 600;
+}
+
+.card-body {
+  color: var(--neo-text-primary);
+}
+
+.card-title {
+  color: var(--neo-cyan);
+  font-weight: 700;
+}
+
+/* Forms */
+.form-control {
+  background: var(--neo-darker);
+  border: 1px solid var(--neo-light-grey);
+  color: var(--neo-text-primary);
+  transition: all 0.2s ease;
+}
+
+.form-control:focus {
+  background: var(--neo-darker);
+  border-color: var(--neo-cyan);
+  color: var(--neo-text-primary);
+  box-shadow: 0 0 0 0.2rem rgba(77, 171, 247, 0.25);
+}
+
+.form-control::placeholder {
+  color: var(--neo-text-muted);
+}
+
+.form-control:disabled {
+  background: var(--neo-black);
+  border: 1px solid var(--neo-grey);
+  color: var(--neo-text-muted);
+  opacity: 0.7;
+}
+
+.form-select {
+  background: var(--neo-darker);
+  border: 1px solid var(--neo-light-grey);
+  color: var(--neo-text-primary);
+}
+
+.form-select:focus {
+  border-color: var(--neo-cyan);
+  box-shadow: 0 0 0 0.2rem rgba(77, 171, 247, 0.25);
+}
+
+.form-select:disabled {
+  background: var(--neo-black);
+  border: 1px solid var(--neo-grey);
+  color: var(--neo-text-muted);
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.form-label {
+  color: var(--neo-text-secondary);
+  font-weight: 600;
+}
+
+/* Modals */
+.modal-content {
+  background: var(--neo-darker);
+  border: 1px solid var(--neo-light-grey);
+}
+
+.modal-header {
+  border-bottom: 1px solid var(--neo-light-grey);
+  background: var(--neo-grey);
+}
+
+.modal-title {
+  color: var(--neo-cyan);
+  font-weight: 700;
+}
+
+.modal-body {
+  color: var(--neo-text-primary);
+}
+
+.modal-footer {
+  border-top: 1px solid var(--neo-grey);
+}
+
+.btn-close {
+  filter: invert(1);
+}
+
+/* Navigation */
+.navbar-dark .navbar-brand {
+  color: var(--neo-text-primary) !important;
+  font-weight: 800;
+  font-size: 1.5rem;
+  text-shadow: 0 0 10px var(--neo-cyan-glow);
+  letter-spacing: 1px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: var(--neo-text-primary) !important;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--neo-dark) !important;
+  text-shadow: 0 0 5px var(--neo-cyan-glow);
+}
+
+.navbar-dark .navbar-nav .nav-link.router-link-active {
+  color: var(--neo-dark) !important;
+  text-shadow: 0 0 5px var(--neo-cyan-glow);
+}
+
+.dropdown-menu {
+  background: linear-gradient(135deg, var(--neo-darker) 0%, var(--neo-grey) 100%);
+  border: 1px solid var(--neo-cyan);
+  box-shadow: 0 0 20px var(--neo-cyan-glow);
+}
+
+.dropdown-item {
+  color: var(--neo-text-primary);
+  transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background: var(--neo-grey);
+  color: var(--neo-cyan);
+}
+
+.dropdown-divider {
+  border-color: var(--neo-light-grey);
+}
+
+/* Tables */
+.table-dark {
+  --bs-table-bg: var(--neo-darker);
+  --bs-table-border-color: var(--neo-light-grey);
+  color: var(--neo-text-primary);
+}
+
+.table-dark th {
+  background: linear-gradient(135deg, var(--neo-grey) 0%, var(--neo-light-grey) 100%);
+  color: var(--neo-cyan);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-color: var(--neo-cyan);
+}
+
+.table-dark td {
+  border-color: var(--neo-light-grey);
+}
+
+.table-dark tbody tr:hover {
+  background: var(--neo-grey);
+  color: var(--neo-cyan);
+}
+
+/* Alerts */
+.alert-success {
+  background: linear-gradient(135deg, var(--neo-green-glow), var(--neo-darker));
+  border: 1px solid var(--neo-green);
+  color: var(--neo-text-primary);
+}
+
+.alert-danger {
+  background: linear-gradient(135deg, var(--neo-pink-glow), var(--neo-darker));
+  border: 1px solid var(--neo-pink);
+  color: var(--neo-text-primary);
+}
+
+.alert-warning {
+  background: linear-gradient(135deg, var(--neo-orange-glow), var(--neo-darker));
+  border: 1px solid var(--neo-orange);
+  color: var(--neo-text-primary);
+}
+
+.alert-info {
+  background: linear-gradient(135deg, var(--neo-cyan-glow), var(--neo-darker));
+  border: 1px solid var(--neo-cyan);
+  color: var(--neo-text-primary);
+}
+
+/* Pagination */
+.pagination .page-link {
+  background: var(--neo-darker);
+  border: 1px solid var(--neo-light-grey);
+  color: var(--neo-text-primary);
+}
+
+.pagination .page-link:hover {
+  background: var(--neo-grey);
+  border-color: var(--neo-cyan);
+  color: var(--neo-cyan);
+  box-shadow: 0 0 5px var(--neo-cyan-glow);
+}
+
+.pagination .page-item.active .page-link {
+  background: linear-gradient(135deg, var(--neo-cyan) 0%, var(--neo-purple) 100%);
+  border-color: var(--neo-cyan);
+  box-shadow: 0 0 10px var(--neo-cyan-glow);
+}
+
+/* Custom Elements */
+.jumbotron {
+  background: var(--neo-cyan) !important;
+  border: 1px solid var(--neo-cyan);
+}
+
+/* Loading Spinner */
+.spinner-border {
+  border-color: var(--neo-cyan);
+  border-right-color: transparent;
+}
+
+/* Text Colors */
+.text-primary {
+  color: var(--neo-cyan) !important;
+}
+
+.text-muted {
+  color: var(--neo-text-muted) !important;
+}
+
+.text-white {
+  color: var(--neo-text-primary) !important;
+}
+
+/* Borders */
+.border-primary {
+  border-color: var(--neo-cyan) !important;
+}
+
+/* Footer */
+footer {
+  background: var(--neo-darker);
+  border-top: 1px solid var(--neo-light-grey);
+  color: var(--neo-text-secondary);
+}
+
+/* Custom Scrollbar - Simplified */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--neo-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--neo-light-grey);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--neo-cyan);
+}
